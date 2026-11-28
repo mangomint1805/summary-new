@@ -25,6 +25,8 @@ var SN_CLASSES = [
     khoa: 'A' }, // TOEIC A: bài mở sau giờ tan học (19:15) của ngày học buổi đó
   { ma: 'TOA120023', ten: 'TOA120023 (3-5-7, 17h45 - 19h15)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24'],
     khoa: 'A' },
+  { ma: 'TOA122624', ten: 'TOA122624 (2-4-6, 19h45 - 21h15)', khaiGiang: '2026-11-30', thu: [2, 4, 6], nghi: [],
+    khoa: 'A' },
   { ma: 'TOPRE120016', ten: 'TOPRE120016 (3-5-7, 19h45 - 21h15)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24'] },
   /* lớp khác vào ôn tập (Quỳnh Như, Tú Anh): tạm mở bài theo lịch lớp TOPRE120016, chờ hai bạn báo lớp học tới buổi mấy */
   { ma: 'TOPRE117109', ten: 'TOPRE117109 (ôn tập)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24'], gioMo: '21:15' }

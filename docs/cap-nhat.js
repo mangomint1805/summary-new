@@ -1,6 +1,13 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-11-29', date: '29/11/2026',
+    title: 'Chào lớp mới TOA122624',
+    items: [
+      "Lớp TOEIC A mới TOA122624 (Thứ 2-4-6, 19h45) đã có trong danh sách chọn lớp ở trang chủ. Bài của mỗi buổi sẽ mở sau giờ học buổi đó."
+    ]
+  },
+  {
     id: '2026-11-28', date: '28/11/2026',
     title: 'Chọn lớp bằng danh sách, có thêm lớp TOPRE117109',
     items: [
