@@ -23,13 +23,13 @@ var SN_CLASSES = [
     moc: ['2026-10-14', 7] }, // 14/10 mới học tới buổi 7 (Listening 3 – Information Questions)
   { ma: 'TOA117110', ten: 'TOA117110 (2-4-6, 17h45 - 19h15)', khaiGiang: '2026-10-26', thu: [2, 4, 6], nghi: [],
     khoa: 'A' }, // TOEIC A: bài mở sau giờ tan học (19:15) của ngày học buổi đó
-  { ma: 'TOA120023', ten: 'TOA120023 (3-5-7, 17h45 - 19h15)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24'],
+  { ma: 'TOA120023', ten: 'TOA120023 (3-5-7, 17h45 - 19h15)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24', '2027-01-02'],
     khoa: 'A' },
-  { ma: 'TOA122624', ten: 'TOA122624 (2-4-6, 19h45 - 21h15)', khaiGiang: '2026-11-30', thu: [2, 4, 6], nghi: [],
+  { ma: 'TOA122624', ten: 'TOA122624 (2-4-6, 19h45 - 21h15)', khaiGiang: '2026-11-30', thu: [2, 4, 6], nghi: ['2027-01-01'],
     khoa: 'A' },
-  { ma: 'TOPRE120016', ten: 'TOPRE120016 (3-5-7, 19h45 - 21h15)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24'] },
+  { ma: 'TOPRE120016', ten: 'TOPRE120016 (3-5-7, 19h45 - 21h15)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24', '2027-01-02'] },
   /* lớp khác vào ôn tập (Quỳnh Như, Tú Anh): tạm mở bài theo lịch lớp TOPRE120016, chờ hai bạn báo lớp học tới buổi mấy */
-  { ma: 'TOPRE117109', ten: 'TOPRE117109 (ôn tập)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24'], gioMo: '21:15' }
+  { ma: 'TOPRE117109', ten: 'TOPRE117109 (ôn tập)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24', '2027-01-02'], gioMo: '21:15' }
 ];
 
 /* Bài học ứng với buổi nào trong lịch 24 buổi (TOEIC PRE ver 3.0) */

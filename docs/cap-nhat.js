@@ -1,6 +1,13 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-11-30', date: '30/11/2026',
+    title: 'Cập nhật lịch nghỉ Tết Dương lịch',
+    items: [
+      "Trung tâm nghỉ Tết Dương lịch từ 01/01 đến 03/01/2027. Lịch mở bài trên web đã tự lùi theo: buổi rơi vào ngày nghỉ được dời sang buổi học kế tiếp, nên các em không bị mở bài sớm hay trễ."
+    ]
+  },
+  {
     id: '2026-11-29', date: '29/11/2026',
     title: 'Chào lớp mới TOA122624',
     items: [
