@@ -1,6 +1,13 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-08', date: '08/12/2026',
+    title: 'Mã lớp ôn tập TOPRE117109: mở hết bài',
+    items: [
+      'Các bạn học bù/ôn tập với mã lớp TOPRE117109 giờ xem được tất cả bài tóm tắt của khoá, không cần chờ tới buổi học nữa.'
+    ]
+  },
+  {
     id: '2026-11-30', date: '30/11/2026',
     title: 'Cập nhật lịch nghỉ Tết Dương lịch',
     items: [

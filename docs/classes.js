@@ -28,8 +28,8 @@ var SN_CLASSES = [
   { ma: 'TOA122624', ten: 'TOA122624 (2-4-6, 19h45 - 21h15)', khaiGiang: '2026-11-30', thu: [2, 4, 6], nghi: ['2027-01-01'],
     khoa: 'A' },
   { ma: 'TOPRE120016', ten: 'TOPRE120016 (3-5-7, 19h45 - 21h15)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24', '2027-01-02'] },
-  /* lớp khác vào ôn tập (Quỳnh Như, Tú Anh): tạm mở bài theo lịch lớp TOPRE120016, chờ hai bạn báo lớp học tới buổi mấy */
-  { ma: 'TOPRE117109', ten: 'TOPRE117109 (ôn tập)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24', '2027-01-02'], gioMo: '21:15' }
+  /* lớp khác vào học bù / ôn tập (Quỳnh Như, Tú Anh): mở hết mọi bài (08/12/2026) */
+  { ma: 'TOPRE117109', ten: 'TOPRE117109 (ôn tập)', khaiGiang: '2026-11-19', thu: [3, 5, 7], nghi: ['2026-11-24', '2027-01-02'], moHet: true }
 ];
 
 /* Bài học ứng với buổi nào trong lịch 24 buổi (TOEIC PRE ver 3.0) */
