@@ -1,6 +1,14 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-08b', date: '08/12/2026',
+    title: 'Bài luyện điền câu bị động',
+    items: [
+      'Có bài luyện mới cho Reading 4: gõ dạng đúng của động từ để luyện cấu trúc bị động (hiện tại, quá khứ, tương lai, hiện tại hoàn thành) và phân biệt chủ động/bị động. 25 câu, chấm ngay và có giải thích tiếng Việt.'
+    ],
+    link: ['reading/luyen-dien-bi-dong.html', 'Làm bài luyện điền']
+  },
+  {
     id: '2026-12-08', date: '08/12/2026',
     title: 'Mã lớp ôn tập TOPRE117109: mở hết bài',
     items: [

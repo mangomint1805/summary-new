@@ -1,0 +1,65 @@
+<!doctype html><html lang="vi"><head>
+<script>try{var d=document.documentElement,k=JSON.parse(localStorage.getItem('mt.skin')||'""');if(k==='scifi')d.setAttribute('data-theme','dark');if(k)d.setAttribute('data-skin',k)}catch(e){}</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>Luyện điền bị động · Reading 4</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css"><script src="../classes.js"></script><link rel="icon" type="image/png" href="../icons/fav-64.png?v=3">
+<style>
+.bd-part{margin:26px 0 6px}
+.bd-part h2{margin:0 0 6px}
+.bd-f{display:inline-block;background:#fff4cc;border:1px solid #ecd3a6;border-radius:8px;padding:4px 10px;font-weight:700;color:#8a4b00}
+.bd-hint{color:var(--dim);font-size:15px;margin:6px 0 0}
+.bd-q{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;background:var(--card)}
+.bd-q .st{font-size:17px;line-height:1.9}
+.bd-q input{font:inherit;font-size:16px;width:11.5em;max-width:60vw;padding:4px 8px;border:none;border-bottom:2px solid var(--ink);background:transparent;text-align:center;border-radius:0}
+.bd-q input:focus{outline:none;border-bottom-color:var(--amber);background:#fffaf0}
+.bd-q.ok input{border-bottom-color:#1f8f6c;color:#1f7a4d;font-weight:700}
+.bd-q.no input{border-bottom-color:#c0392b;color:#c0392b}
+.bd-fb{display:none;margin-top:6px;font-size:15px;padding:8px 10px;border-radius:8px}
+.bd-q.ok .bd-fb{display:block;background:#e6f6ee}
+.bd-q.no .bd-fb{display:block;background:#fdecea}
+.bd-bar{position:sticky;bottom:0;z-index:5;display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:20px 0 0;padding:12px 14px;border-radius:14px 14px 0 0;background:var(--card);border:1px solid var(--line);box-shadow:0 -6px 16px -10px rgba(0,0,0,.25)}
+.bd-bar button{font:inherit;font-weight:700;padding:10px 16px;border-radius:10px;border:1.5px solid var(--amber);cursor:pointer}
+.bd-bar .main{background:var(--amber);color:#fff}
+.bd-bar .alt{background:var(--card);color:var(--amber-ink)}
+.bd-bar b{font-size:18px}
+</style>
+</head><body data-nav="home"><header class="top"><a href="../index.html">TOEIC Pre · Tóm tắt kiến thức</a></header><main><p class="sub"><a href="unit-04-active-passive-voice.html">← Reading 4: Active &amp; Passive Voice</a></p>
+<h1>Luyện điền: câu bị động</h1><p class="sub">Gõ dạng đúng của động từ trong ngoặc · 25 câu · bấm Enter hoặc chuyển ô là tự chấm</p>
+<div class="doc"><p><b>Công thức:</b> <span class="bd-f">S + be + V3 (+ by O)</span>. Chữ <b>be</b> chia theo <b>thì</b> và <b>chủ ngữ</b> (số ít/số nhiều). Ở phần 5, có câu <b>chủ động</b> nên đọc kỹ xem sau chỗ trống có tân ngữ không nha.</p>
+<div id="bd"></div>
+<div class="bd-bar"><button type="button" class="main" id="bdAll">Chấm tất cả</button><button type="button" class="alt" id="bdReset">Làm lại</button><span>Đúng: <b id="bdScore">0</b>/<b id="bdTot">0</b></span></div>
+</div></main><footer>TOEIC Pre · Tóm tắt kiến thức</footer>
+<script>
+(function(){
+var P=[["Phần 1 · Hiện tại đơn", "am / is / are + V3", "Dấu hiệu: every day/week, usually, in many countries…", [["English _____ (speak) in many countries.", ["is spoken"], "Tiếng Anh <b>được nói</b> → bị động; sự thật hiện tại, English số ít → <b>is spoken</b>."], ["The office _____ (clean) every evening.", ["is cleaned"], "Văn phòng <b>được dọn</b>; every evening → hiện tại → <b>is cleaned</b>."], ["These cars _____ (make) in Japan.", ["are made"], "cars số nhiều → <b>are</b>; make → made (bất quy tắc)."], ["Emails _____ (check) by the secretary every morning.", ["are checked"], "Có <b>by</b> → bị động; Emails số nhiều → <b>are checked</b>."], ["The meeting room _____ (use) for training on Fridays.", ["is used"], "Phòng họp <b>được dùng</b>; room số ít → <b>is used</b>."]]], ["Phần 2 · Quá khứ đơn", "was / were + V3", "Dấu hiệu: yesterday, last week/month, … ago, in 2010…", [["The report _____ (finish) yesterday.", ["was finished"], "yesterday → quá khứ; report số ít → <b>was finished</b>."], ["The invitations _____ (send) to all guests last week.", ["were sent"], "invitations số nhiều → <b>were</b>; send → sent."], ["This hotel _____ (build) in 2010.", ["was built"], "Khách sạn <b>được xây</b>; build → built."], ["The concert _____ (cancel) because of the rain.", ["was cancelled", "was canceled"], "Buổi hoà nhạc <b>bị huỷ</b> (đã xảy ra) → <b>was cancelled</b>."], ["Two new employees _____ (hire) last month.", ["were hired"], "employees số nhiều + last month → <b>were hired</b>."]]], ["Phần 3 · Tương lai & động từ khuyết thiếu", "will be / can be / must be + V3", "Sau will, can, must, should… luôn là <b>be</b> nguyên mẫu.", [["The results _____ (announce) next Monday.", ["will be announced"], "next Monday → tương lai → <b>will be announced</b>."], ["Dinner _____ (serve) at 7 p.m. tomorrow.", ["will be served"], "Bữa tối <b>được phục vụ</b>; tomorrow → <b>will be served</b>."], ["All forms must _____ (sign) before Friday.", ["be signed"], "Sau <b>must</b> dùng <b>be + V3</b> → <b>be signed</b>."], ["Tickets can _____ (buy) online.", ["be bought"], "Sau <b>can</b> → <b>be + V3</b>; buy → bought."], ["The new branch _____ (open) by the CEO next month.", ["will be opened"], "Có <b>by the CEO</b> + next month → <b>will be opened</b>."]]], ["Phần 4 · Hiện tại hoàn thành", "have / has been + V3", "Dấu hiệu: already, just, recently, since, for… (việc đã xong, kết quả còn tới bây giờ).", [["Your order _____ (ship). It will arrive tomorrow.", ["has been shipped"], "Đơn hàng <b>đã được gửi</b> (kết quả: mai tới) → order số ít → <b>has been shipped</b>."], ["All the rooms _____ (book) for the conference already.", ["have been booked"], "rooms số nhiều + already → <b>have been booked</b>."]]], ["Phần 5 · Chủ động hay bị động?", "Có tân ngữ sau chỗ trống → chủ động · Không có tân ngữ / có by → bị động", "Chia đúng thì theo từ chỉ thời gian.", [["The manager _____ (check) the report yesterday.", ["checked"], "Sau chỗ trống có tân ngữ <b>the report</b> → chủ động; yesterday → <b>checked</b>."], ["The report _____ (check) by the manager yesterday.", ["was checked"], "Có <b>by the manager</b> → bị động → <b>was checked</b>."], ["Our team _____ (hold) a meeting every Monday.", ["holds"], "Có tân ngữ <b>a meeting</b> → chủ động; team số ít, hiện tại → <b>holds</b>."], ["The meeting _____ (hold) every Monday.", ["is held"], "Cuộc họp <b>được tổ chức</b>, không có tân ngữ → <b>is held</b>."], ["Ms. Lee _____ (invite) to the party last week.", ["was invited"], "Ms. Lee <b>được mời</b> (sau chỗ trống không có tân ngữ) → <b>was invited</b>."], ["Ms. Lee _____ (invite) all her colleagues to the party last week.", ["invited"], "Có tân ngữ <b>all her colleagues</b> → chủ động → <b>invited</b>."], ["The venue _____ (book) by the event coordinator tomorrow.", ["will be booked"], "Có <b>by</b> + tomorrow → <b>will be booked</b>."], ["The event coordinator _____ (book) the venue tomorrow.", ["will book"], "Có tân ngữ <b>the venue</b> → chủ động + tomorrow → <b>will book</b>."]]]];
+var box=document.getElementById('bd'),n=0,items=[];
+function norm(s){return String(s||'').toLowerCase().replace(/[’']/g,"'").replace(/[.,!?;:]/g,'').replace(/\s+/g,' ').trim();}
+P.forEach(function(p){
+  var h=document.createElement('section');h.className='bd-part';
+  h.innerHTML='<h2>'+p[0]+'</h2><span class="bd-f">'+p[1]+'</span><p class="bd-hint">'+p[2]+'</p>';
+  p[3].forEach(function(q){
+    n++;var d=document.createElement('div');d.className='bd-q';
+    var parts=q[0].split('_____');
+    d.innerHTML='<div class="st"><b>'+n+'.</b> '+parts[0]+'<input autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Câu '+n+'">'+parts[1]+'</div><div class="bd-fb"></div>';
+    var inp=d.querySelector('input'),fb=d.querySelector('.bd-fb');
+    var it={d:d,inp:inp,ans:q[1],why:q[2],done:false};
+    function check(force){
+      var v=norm(inp.value);if(!v&&!force){return;}
+      var ok=it.ans.some(function(a){return norm(a)===v;});
+      d.classList.toggle('ok',ok);d.classList.toggle('no',!ok);it.done=true;
+      fb.innerHTML=(ok?'✅ Đúng rồi! ':'❌ Đáp án: <b>'+it.ans[0]+'</b>. ')+it.why;
+      score();
+    }
+    inp.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();check(false);var nx=items[items.indexOf(it)+1];if(nx)nx.inp.focus();}});
+    inp.addEventListener('change',function(){check(false);});
+    it.check=check;items.push(it);h.appendChild(d);
+  });
+  box.appendChild(h);
+});
+document.getElementById('bdTot').textContent=n;
+function score(){document.getElementById('bdScore').textContent=items.filter(function(i){return i.d.classList.contains('ok');}).length;}
+document.getElementById('bdAll').onclick=function(){items.forEach(function(i){i.check(true);});};
+document.getElementById('bdReset').onclick=function(){items.forEach(function(i){i.inp.value='';i.d.classList.remove('ok','no');});score();window.scrollTo({top:0,behavior:'smooth'});};
+})();
+</script>
+</body></html>
