@@ -1,6 +1,15 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-12', date: '12/12/2026',
+    title: 'Exam Master 1: file nghe + chữa phần nghe',
+    items: [
+      'Có trang chữa phần nghe đề Exam Master 1 (Part 1 và Part 2, 31 câu): nghe lại từng câu, tự chọn rồi mở lời thoại có dịch tiếng Việt và giải thích vì sao đúng, vì sao sai.',
+      'Lời thoại Part 2 đã được dò lại theo đúng file nghe, nên các em làm trên web sẽ khớp với audio.'
+    ],
+    link: ['review/exam-master-1.html', 'Xem Exam Master 1']
+  },
+  {
     id: '2026-12-11', date: '11/12/2026',
     title: 'Thêm Từ điển Minto',
     items: [
