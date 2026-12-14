@@ -1,6 +1,13 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-14b', date: '14/12/2026',
+    title: 'Sửa lỗi chính tả trong Exam Master 2',
+    items: [
+      'Câu 123 (Part 5) Exam Master 2 lớp A: sửa đáp án (C) bị in sai thành "mistaking" cho dễ đọc. Đáp án đúng vẫn là (A) mistakenly.'
+    ]
+  },
+  {
     id: '2026-12-14', date: '14/12/2026',
     title: 'TOEIC A: Exam Master 4 có file nghe + chữa bài',
     items: [
