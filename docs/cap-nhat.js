@@ -1,6 +1,16 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-14', date: '14/12/2026',
+    title: 'TOEIC A: Exam Master 4 có file nghe + chữa bài',
+    items: [
+      'Lớp A có thêm trang Exam Master 4 (Part 1, 2, 5, 6): nghe lại từng câu, tự chọn rồi xem dịch tiếng Việt và giải thích vì sao đúng, vì sao sai.',
+      'Đây là đề luyện cuối cùng trước Progress Test 2 – làm lại các câu sai và ôn Error Log nha.',
+      'Bài mở sau buổi học Exam Master 4 của lớp.'
+    ],
+    link: ['a/review/exam-master-4.html', 'Xem Exam Master 4']
+  },
+  {
     id: '2026-12-13', date: '13/12/2026',
     title: 'TOEIC A: Exam Master 3 có file nghe + chữa bài',
     items: [
