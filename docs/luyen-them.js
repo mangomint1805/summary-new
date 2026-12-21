@@ -22,6 +22,13 @@
     mh: ['💪', 'Đề khó: Part 3 + Part 6', 'Hội thoại dài & đoạn văn điền từ', T + 'mini.html?m=hard'],
     gt: ['🔤', 'Gõ từ rơi', 'Trò chơi ôn từ vựng TOEIC', T + 'go-tu.html'],
     ets: ['🎯', 'Luyện đề TOEIC', 'Đề ETS thật, chấm điểm ngay', T],
+    b1: ['🪤', 'Luyện bẫy Part 1', 'Chọn sai là biết mình sập bẫy gì', T + 'bay.html#p1'],
+    b2: ['🪤', 'Luyện bẫy Part 2', 'Âm giống nhau, lặp từ, sai thời gian…', T + 'bay.html#p2'],
+    b3: ['🪤', 'Luyện bẫy Part 3', 'Người nói đổi ý, nhầm người, trùng chữ…', T + 'bay.html#p3'],
+    b4: ['🪤', 'Luyện bẫy Part 4', 'Trùng chữ, nhầm con số, hiểu nghĩa đen…', T + 'bay.html#p4'],
+    b5: ['🪤', 'Luyện bẫy Part 5', 'Chủ ngữ giả, sai loại từ, từ nhìn giống nhau…', T + 'bay.html#p5'],
+    b6: ['🪤', 'Luyện bẫy Part 6', 'Từ nối sai logic, câu lạc đoạn…', T + 'bay.html#p6'],
+    b7: ['🪤', 'Luyện bẫy Part 7', 'Quên chữ NOT, trùng chữ khác ý…', T + 'bay.html#p7'],
     // chuyên đề (luôn mở, trên chính web này)
     c_lt: ['📘', 'Chuyên đề Tính – Danh – Động – Trạng', 'Kèm 12 câu luyện Part 5', 'chuyen-de/phan-biet-loai-tu.html'],
     c_dt: ['📘', 'Chuyên đề Đại từ', 'Kèm 12 câu luyện Part 5', 'chuyen-de/dai-tu.html'],
@@ -37,23 +44,27 @@
     c_b2: ['📘', 'Chuyên đề Trả lời gián tiếp Part 2', 'Kèm 12 câu luyện', 'chuyen-de/tra-loi-gian-tiep-part-2.html'],
     c_pp: ['📘', 'Chuyên đề Cách nói lại Part 3–4', 'Kèm 12 câu luyện', 'chuyen-de/paraphrase-part-3-4.html']
   };
-  var P1 = ['p1', 'md', 'c_b1'], P2 = ['px', 'p2', 'm2', 'c_b2'], P3 = ['p3', 'c_pp', 'md'], P4 = ['p4', 'c_pp', 'md'];
+  var P1 = ['p1', 'b1', 'md', 'c_b1'], P2 = ['px', 'b2', 'p2', 'm2', 'c_b2'], P3 = ['p3', 'b3', 'c_pp', 'md'], P4 = ['p4', 'b4', 'c_pp', 'md'];
   var MAP = OLD ? {
     L1: P1, L2: P1, L3: P2, L4: P2, L5: P2, L6: P2, L7: P3, L8: P3, L9: P3, L10: P4, L11: P4,
-    R1: ['m5', 'c_lt', 'c_dt', 'gt'], R2: ['m5', 'c_lt', 'c_ss', 'gt'], R3: ['m5', 'c_th', 'gt'], R4: ['m5', 'c_bd', 'gt'],
-    R5: ['m5', 'c_tv', 'gt'], R7: ['m5', 'c_lt', 'gt'], R8: ['m5', 'c_li', 'gt'], R9: ['m5', 'c_gt', 'gt'], R10: ['m5', 'c_qh', 'gt'],
-    R11: ['m5', 'gt'], R12: ['m5', 'c_hh', 'gt'],
+    R1: ['m5', 'b5', 'c_lt', 'c_dt', 'gt'], R2: ['m5', 'b5', 'c_lt', 'c_ss', 'gt'], R3: ['m5', 'b5', 'c_th', 'gt'], R4: ['m5', 'b5', 'c_bd', 'gt'],
+    R5: ['m5', 'b5', 'c_tv', 'gt'], R7: ['m5', 'b5', 'c_lt', 'gt'], R8: ['m5', 'b5', 'c_li', 'gt'], R9: ['m5', 'b5', 'c_gt', 'gt'], R10: ['m5', 'b5', 'c_qh', 'gt'],
+    R11: ['m5', 'b5', 'gt'], R12: ['m5', 'b5', 'c_hh', 'gt'],
     PT1: ['md', 'm5', 'ets'], PT2: ['md', 'm5', 'ets']
   } : {
     L1: P1, L2: P1, L3: P2, L4: P2, L5: P2, L6: P3, L7: P3, L8: P4,
-    R1: ['m5', 'c_lt', 'c_dt', 'gt'], R2: ['m5', 'c_lt', 'c_ss', 'gt'], R3: ['m5', 'c_th', 'gt'], R4: ['m5', 'c_bd', 'gt'],
-    R5: ['m5', 'c_lt', 'gt'], R6: ['m5', 'c_li', 'c_gt', 'gt'], R7: ['m5', 'c_ss', 'gt'],
+    R1: ['m5', 'b5', 'c_lt', 'c_dt', 'gt'], R2: ['m5', 'b5', 'c_lt', 'c_ss', 'gt'], R3: ['m5', 'b5', 'c_th', 'gt'], R4: ['m5', 'b5', 'c_bd', 'gt'],
+    R5: ['m5', 'b5', 'c_lt', 'gt'], R6: ['m5', 'b5', 'c_li', 'c_gt', 'gt'], R7: ['m5', 'b5', 'c_ss', 'gt'],
     W1: ['md', 'p1', 'm5'], W2: ['md', 'm5', 'c_th'], W3: ['md', 'm5', 'c_li'], W4: ['md', 'm5', 'c_hh'],
     PT1: ['md', 'm5', 'ets'], PT2: ['md', 'm5', 'ets'],
-    AR1: ['m5', 'c_dt', 'c_lt', 'mh'], AR2: ['m5', 'c_lt', 'c_ss', 'mh'], AR3: ['m5', 'c_th', 'c_bd', 'mh'],
-    AR4: ['m5', 'c_li', 'c_gt', 'mh'], AR5: ['m5', 'c_qh', 'mh'], AR6: ['m5', 'c_tv', 'mh'],
-    AL1: ['p1', 'md', 'c_b1'], AL2: ['px', 'p2', 'c_b2'], AL3: ['p3', 'mh', 'c_pp'], AL4: ['p3', 'mh', 'c_pp'],
-    AL5: ['p4', 'c_pp', 'ets'], AL6: ['p4', 'c_pp', 'ets'],
+    AR1: ['m5', 'b5', 'c_dt', 'c_lt', 'mh'], AR2: ['m5', 'b5', 'c_lt', 'c_ss', 'mh'], AR3: ['m5', 'b5', 'c_th', 'c_bd', 'mh'],
+    AR4: ['m5', 'b5', 'c_li', 'c_gt', 'mh'], AR5: ['m5', 'b5', 'c_qh', 'mh'], AR6: ['m5', 'b5', 'c_tv', 'mh'],
+    AL1: ['p1', 'b1', 'md', 'c_b1'], AL2: ['px', 'b2', 'p2', 'c_b2'], AL3: ['p3', 'b3', 'mh', 'c_pp'], AL4: ['p3', 'b3', 'mh', 'c_pp'],
+    AL5: ['p4', 'b4', 'c_pp', 'ets'], AL6: ['p4', 'b4', 'c_pp', 'ets'],
+    BR1: ['m5', 'b5', 'c_lt', 'c_tv'], BR2: ['m5', 'b5', 'c_th', 'c_bd', 'c_qh'], BR3: ['m5', 'b5', 'c_li', 'c_gt'], BR4: ['b7', 'ets'], BR5: ['b7', 'ets'],
+    BR6: ['m5', 'b5', 'b6', 'mh'], BR7: ['b7', 'ets'], BR8: ['b7', 'ets'], BR9: ['b7', 'ets'],
+    BL1: ['p1', 'b1', 'c_b1'], BL2: ['px', 'b2', 'p2', 'c_b2'], BL3: ['p3', 'b3', 'c_pp', 'mh'], BL4: ['p4', 'b4', 'c_pp'], BL5: ['p3', 'p4', 'b3', 'b4'],
+    BL6: ['b1', 'b2', 'px', 'm2'], BL7: ['p3', 'b3', 'mh'], BL8: ['p4', 'b4', 'c_pp'], BL9: ['b3', 'b4', 'c_pp', 'ets'],
     APRE: ['md', 'm5', 'px', 'c_lt']
   };
 

@@ -1,6 +1,14 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-22c', date: '22/12/2026',
+    title: 'Thêm phần Luyện bẫy sau mỗi bài 🪤',
+    items: [
+      'Khung "Luyện thêm sau bài này" ở cuối bài Listening và Reading có thêm Luyện bẫy đúng Part vừa học. Khoá TOEIC B cũng có khung này rồi nha.',
+      'Chọn sai là biết mình sập bẫy gì và cách né, câu nào cũng giải thích tiếng Việt.'
+    ]
+  },
+  {
     id: '2026-12-22b', date: '22/12/2026',
     title: 'Ô tìm kiếm ghi đúng tên bài',
     items: [
