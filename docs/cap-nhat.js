@@ -1,6 +1,13 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-22d', date: '22/12/2026',
+    title: 'Thêm Luyện Part 5 sau bài Reading 📝',
+    items: [
+      'Khung "Luyện thêm sau bài này" ở cuối bài Reading có thêm Luyện Part 5: 100 câu chia theo dạng, có các bước giải tiếng Việt.'
+    ]
+  },
+  {
     id: '2026-12-22c', date: '22/12/2026',
     title: 'Thêm phần Luyện bẫy sau mỗi bài 🪤',
     items: [

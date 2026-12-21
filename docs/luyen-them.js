@@ -29,6 +29,7 @@
     b5: ['🪤', 'Luyện bẫy Part 5', 'Chủ ngữ giả, sai loại từ, từ nhìn giống nhau…', T + 'bay.html#p5'],
     b6: ['🪤', 'Luyện bẫy Part 6', 'Từ nối sai logic, câu lạc đoạn…', T + 'bay.html#p6'],
     b7: ['🪤', 'Luyện bẫy Part 7', 'Quên chữ NOT, trùng chữ khác ý…', T + 'bay.html#p7'],
+    q5: ['📝', 'Luyện Part 5 · 100 câu', 'Chọn đúng dạng vừa học, có các bước giải', T + 'p5.html'],
     // chuyên đề (luôn mở, trên chính web này)
     c_lt: ['📘', 'Chuyên đề Tính – Danh – Động – Trạng', 'Kèm 12 câu luyện Part 5', 'chuyen-de/phan-biet-loai-tu.html'],
     c_dt: ['📘', 'Chuyên đề Đại từ', 'Kèm 12 câu luyện Part 5', 'chuyen-de/dai-tu.html'],
@@ -47,22 +48,22 @@
   var P1 = ['p1', 'b1', 'md', 'c_b1'], P2 = ['px', 'b2', 'p2', 'm2', 'c_b2'], P3 = ['p3', 'b3', 'c_pp', 'md'], P4 = ['p4', 'b4', 'c_pp', 'md'];
   var MAP = OLD ? {
     L1: P1, L2: P1, L3: P2, L4: P2, L5: P2, L6: P2, L7: P3, L8: P3, L9: P3, L10: P4, L11: P4,
-    R1: ['m5', 'b5', 'c_lt', 'c_dt', 'gt'], R2: ['m5', 'b5', 'c_lt', 'c_ss', 'gt'], R3: ['m5', 'b5', 'c_th', 'gt'], R4: ['m5', 'b5', 'c_bd', 'gt'],
-    R5: ['m5', 'b5', 'c_tv', 'gt'], R7: ['m5', 'b5', 'c_lt', 'gt'], R8: ['m5', 'b5', 'c_li', 'gt'], R9: ['m5', 'b5', 'c_gt', 'gt'], R10: ['m5', 'b5', 'c_qh', 'gt'],
-    R11: ['m5', 'b5', 'gt'], R12: ['m5', 'b5', 'c_hh', 'gt'],
+    R1: ['m5', 'b5', 'q5', 'c_lt', 'c_dt', 'gt'], R2: ['m5', 'b5', 'q5', 'c_lt', 'c_ss', 'gt'], R3: ['m5', 'b5', 'q5', 'c_th', 'gt'], R4: ['m5', 'b5', 'q5', 'c_bd', 'gt'],
+    R5: ['m5', 'b5', 'q5', 'c_tv', 'gt'], R7: ['m5', 'b5', 'q5', 'c_lt', 'gt'], R8: ['m5', 'b5', 'q5', 'c_li', 'gt'], R9: ['m5', 'b5', 'q5', 'c_gt', 'gt'], R10: ['m5', 'b5', 'q5', 'c_qh', 'gt'],
+    R11: ['m5', 'b5', 'q5', 'gt'], R12: ['m5', 'b5', 'q5', 'c_hh', 'gt'],
     PT1: ['md', 'm5', 'ets'], PT2: ['md', 'm5', 'ets']
   } : {
     L1: P1, L2: P1, L3: P2, L4: P2, L5: P2, L6: P3, L7: P3, L8: P4,
-    R1: ['m5', 'b5', 'c_lt', 'c_dt', 'gt'], R2: ['m5', 'b5', 'c_lt', 'c_ss', 'gt'], R3: ['m5', 'b5', 'c_th', 'gt'], R4: ['m5', 'b5', 'c_bd', 'gt'],
-    R5: ['m5', 'b5', 'c_lt', 'gt'], R6: ['m5', 'b5', 'c_li', 'c_gt', 'gt'], R7: ['m5', 'b5', 'c_ss', 'gt'],
+    R1: ['m5', 'b5', 'q5', 'c_lt', 'c_dt', 'gt'], R2: ['m5', 'b5', 'q5', 'c_lt', 'c_ss', 'gt'], R3: ['m5', 'b5', 'q5', 'c_th', 'gt'], R4: ['m5', 'b5', 'q5', 'c_bd', 'gt'],
+    R5: ['m5', 'b5', 'q5', 'c_lt', 'gt'], R6: ['m5', 'b5', 'q5', 'c_li', 'c_gt', 'gt'], R7: ['m5', 'b5', 'q5', 'c_ss', 'gt'],
     W1: ['md', 'p1', 'm5'], W2: ['md', 'm5', 'c_th'], W3: ['md', 'm5', 'c_li'], W4: ['md', 'm5', 'c_hh'],
     PT1: ['md', 'm5', 'ets'], PT2: ['md', 'm5', 'ets'],
-    AR1: ['m5', 'b5', 'c_dt', 'c_lt', 'mh'], AR2: ['m5', 'b5', 'c_lt', 'c_ss', 'mh'], AR3: ['m5', 'b5', 'c_th', 'c_bd', 'mh'],
-    AR4: ['m5', 'b5', 'c_li', 'c_gt', 'mh'], AR5: ['m5', 'b5', 'c_qh', 'mh'], AR6: ['m5', 'b5', 'c_tv', 'mh'],
+    AR1: ['m5', 'b5', 'q5', 'c_dt', 'c_lt', 'mh'], AR2: ['m5', 'b5', 'q5', 'c_lt', 'c_ss', 'mh'], AR3: ['m5', 'b5', 'q5', 'c_th', 'c_bd', 'mh'],
+    AR4: ['m5', 'b5', 'q5', 'c_li', 'c_gt', 'mh'], AR5: ['m5', 'b5', 'q5', 'c_qh', 'mh'], AR6: ['m5', 'b5', 'q5', 'c_tv', 'mh'],
     AL1: ['p1', 'b1', 'md', 'c_b1'], AL2: ['px', 'b2', 'p2', 'c_b2'], AL3: ['p3', 'b3', 'mh', 'c_pp'], AL4: ['p3', 'b3', 'mh', 'c_pp'],
     AL5: ['p4', 'b4', 'c_pp', 'ets'], AL6: ['p4', 'b4', 'c_pp', 'ets'],
-    BR1: ['m5', 'b5', 'c_lt', 'c_tv'], BR2: ['m5', 'b5', 'c_th', 'c_bd', 'c_qh'], BR3: ['m5', 'b5', 'c_li', 'c_gt'], BR4: ['b7', 'ets'], BR5: ['b7', 'ets'],
-    BR6: ['m5', 'b5', 'b6', 'mh'], BR7: ['b7', 'ets'], BR8: ['b7', 'ets'], BR9: ['b7', 'ets'],
+    BR1: ['m5', 'b5', 'q5', 'c_lt', 'c_tv'], BR2: ['m5', 'b5', 'q5', 'c_th', 'c_bd', 'c_qh'], BR3: ['m5', 'b5', 'q5', 'c_li', 'c_gt'], BR4: ['b7', 'ets'], BR5: ['b7', 'ets'],
+    BR6: ['m5', 'b5', 'q5', 'b6', 'mh'], BR7: ['b7', 'ets'], BR8: ['b7', 'ets'], BR9: ['b7', 'ets'],
     BL1: ['p1', 'b1', 'c_b1'], BL2: ['px', 'b2', 'p2', 'c_b2'], BL3: ['p3', 'b3', 'c_pp', 'mh'], BL4: ['p4', 'b4', 'c_pp'], BL5: ['p3', 'p4', 'b3', 'b4'],
     BL6: ['b1', 'b2', 'px', 'm2'], BL7: ['p3', 'b3', 'mh'], BL8: ['p4', 'b4', 'c_pp'], BL9: ['b3', 'b4', 'c_pp', 'ets'],
     APRE: ['md', 'm5', 'px', 'c_lt']
