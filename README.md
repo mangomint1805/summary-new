@@ -24,7 +24,7 @@ Thêm lớp mới / sửa lịch: mở file `docs/classes.js`, sửa danh sách 
 - `nghi`: ngày lớp nghỉ (`'2026-11-20'`…), các buổi sau tự lùi lại.
 - `moc`: (tuỳ chọn) `['2026-10-14', 7]` = tới ngày 14/10 lớp đã học xong buổi 7; các buổi sau tính tiếp từ mốc này. Dùng khi lớp chậm/nhanh hơn lịch.
 - `hocToi`: (tuỳ chọn) ép mở tới buổi số mấy dù chưa tới ngày.
-- `khoa`: (tuỳ chọn) `'A'` = lớp TOEIC A (lịch và bài trong `SN_SESSIONS_A`); bỏ trống = TOEIC Pre.
+- `khoa`: (tuỳ chọn) `'A'` = lớp TOEIC A (lịch và bài trong `SN_SESSIONS_A`); `'B'` = lớp TOEIC B (`SN_SESSIONS_B`); bỏ trống = TOEIC Pre.
 
 Khi học sinh vào lại web, nếu lớp có bài mới mở kể từ lần vào trước thì hiện thông báo ở cuối màn hình (máy học sinh tự nhớ, lần đầu vào không báo).
 
@@ -54,6 +54,35 @@ Lớp TOEIC A (mã `TOA117110`) chỉ thấy các bài dưới đây; lớp TOEI
 | Unit 4 | Community | [Reading](https://mangomint1805.github.io/summary-new/a/reading/unit-04-community.html) | [Listening](https://mangomint1805.github.io/summary-new/a/listening/unit-04-community.html) |
 | Unit 5 | Investment | [Reading](https://mangomint1805.github.io/summary-new/a/reading/unit-05-investment.html) | [Listening](https://mangomint1805.github.io/summary-new/a/listening/unit-05-investment.html) |
 | Unit 6 | Work Issues | [Reading](https://mangomint1805.github.io/summary-new/a/reading/unit-06-work-issues.html) | [Listening](https://mangomint1805.github.io/summary-new/a/listening/unit-06-work-issues.html) |
+
+## TOEIC B
+
+Lớp TOEIC B (`khoa: 'B'`) chỉ thấy các bài dưới đây. Lịch 24 buổi trong `SN_SESSIONS_B`: buổi 11–12, 22–23 Exam master; buổi 13, 24 Progress Test.
+
+| Buổi | Bài | Nội dung |
+|---|---|---|
+| 1 | [Reading 1](https://mangomint1805.github.io/summary-new/b/reading/unit-01-word-formation-infinitives-gerunds.html) | Word Formation, Infinitives & Gerunds |
+| 2 | [Listening 1](https://mangomint1805.github.io/summary-new/b/listening/unit-01-pictures-people-things.html) | Part 1: Pictures of People & Things |
+| 3 | [Reading 2](https://mangomint1805.github.io/summary-new/b/reading/unit-02-tenses-passive-conditional-relative.html) | Tenses, Passive Voice, Conditionals & Relative Pronouns |
+| 4 | [Listening 2](https://mangomint1805.github.io/summary-new/b/listening/unit-02-yes-no-wh-questions.html) | Part 2: Yes/No & Wh-questions |
+| 5 | [Reading 3](https://mangomint1805.github.io/summary-new/b/reading/unit-03-prepositions-conjunctions.html) | Prepositions & Conjunctions |
+| 6 | [Listening 3](https://mangomint1805.github.io/summary-new/b/listening/unit-03-part-3-business-personnel-travel.html) | Part 3: Business, Personnel, Office Equipment & Travel |
+| 7 | [Reading 4](https://mangomint1805.github.io/summary-new/b/reading/unit-04-single-passages.html) | Part 7: Single Passages |
+| 8 | [Listening 4](https://mangomint1805.github.io/summary-new/b/listening/unit-04-part-4-meetings-broadcasts-announcements.html) | Part 4: Meetings, Broadcasts & Announcements |
+| 9 | [Reading 5](https://mangomint1805.github.io/summary-new/b/reading/unit-05-double-triple-passages.html) | Part 7: Double & Triple Passages |
+| 10 | [Listening 5](https://mangomint1805.github.io/summary-new/b/listening/unit-05-part-3-4-recruitment-contracts-promotions.html) | Part 3, 4: Recruitment, Contracts, Promotions & Accounting |
+| 11 | [Exam Master 1](https://mangomint1805.github.io/summary-new/b/review/exam-master-1.html) | Luyện đề & Error Log |
+| 12 | [Exam Master 2](https://mangomint1805.github.io/summary-new/b/review/exam-master-2.html) | Luyện đề & Error Log |
+| 14 | [Reading 6](https://mangomint1805.github.io/summary-new/b/reading/unit-06-practice-part-5-6.html) | Reading Practice Part 5, 6 |
+| 15 | [Listening 6](https://mangomint1805.github.io/summary-new/b/listening/unit-06-practice-part-1-2.html) | Listening Practice Part 1, 2 |
+| 16 | [Reading 7](https://mangomint1805.github.io/summary-new/b/reading/unit-07-practice-part-7-1.html) | Reading Practice Part 7 (1) |
+| 17 | [Listening 7](https://mangomint1805.github.io/summary-new/b/listening/unit-07-practice-part-3.html) | Listening Practice Part 3 |
+| 18 | [Reading 8](https://mangomint1805.github.io/summary-new/b/reading/unit-08-practice-part-7-2.html) | Reading Practice Part 7 (2) |
+| 19 | [Listening 8](https://mangomint1805.github.io/summary-new/b/listening/unit-08-practice-part-4.html) | Listening Practice Part 4 |
+| 20 | [Reading 9](https://mangomint1805.github.io/summary-new/b/reading/unit-09-practice-part-7-3.html) | Reading Practice Part 7 (3) |
+| 21 | [Listening 9](https://mangomint1805.github.io/summary-new/b/listening/unit-09-practice-part-3-4.html) | Listening Practice Part 3, 4 |
+| 22 | [Exam Master 3](https://mangomint1805.github.io/summary-new/b/review/exam-master-3.html) | Luyện đề & Error Log |
+| 23 | [Exam Master 4](https://mangomint1805.github.io/summary-new/b/review/exam-master-4.html) | Luyện đề & Error Log |
 
 ## Reading
 

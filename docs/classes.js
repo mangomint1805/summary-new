@@ -15,7 +15,7 @@
                'ten', ví dụ '19h45 - 21h15' → mở lúc 21:15).
    gioMo     : (không bắt buộc) giờ mở bài khác giờ tan học, dạng 'HH:MM' ('00:00' = mở từ 0h ngày học).
    moHet     : (không bắt buộc) true = mở hết mọi bài của khoá, không khoá theo lịch (cho bạn ôn tập).
-   khoa      : (không bắt buộc) khoá học: 'Pre' (mặc định, TOEIC Pre ver 3.0) hoặc 'A' (TOEIC A).
+   khoa      : (không bắt buộc) khoá học: 'Pre' (mặc định, TOEIC Pre ver 3.0) 'A' (TOEIC A) hoặc 'B' (TOEIC B).
                Lớp chỉ thấy và mở được bài của khoá mình.
    ===================================================================== */
 var SN_CLASSES = [
@@ -165,13 +165,44 @@ var SN_OTHER_A = {
     SN_FILES['a/listening/' + f] = 'AL' + n;
   });
 })();
+/* ----- Khoá TOEIC B (24 buổi): Reading và Listening xen kẽ, buổi 11–12 và 22–23 Exam master ----- */
+var SN_SESSIONS_B = { BR1: 1, BL1: 2, BR2: 3, BL2: 4, BR3: 5, BL3: 6, BR4: 7, BL4: 8, BR5: 9, BL5: 10, BEM1: 11, BEM2: 12, BR6: 14, BL6: 15, BR7: 16, BL7: 17, BR8: 18, BL8: 19, BR9: 20, BL9: 21, BEM3: 22, BEM4: 23 };
+var SN_OTHER_B = { 11: 'Exam master 1', 12: 'Exam master 2', 13: 'Progress Test 1', 22: 'Exam master 3', 23: 'Exam master 4', 24: 'Progress Test 2' };
+(function () {
+  var B = {
+    BR1: ['b/reading/unit-01-word-formation-infinitives-gerunds.html', 'TOEIC B · Reading 1 · Word Formation, Infinitives & Gerunds'],
+    BL1: ['b/listening/unit-01-pictures-people-things.html', 'TOEIC B · Listening 1 · Part 1: Pictures of People & Things'],
+    BR2: ['b/reading/unit-02-tenses-passive-conditional-relative.html', 'TOEIC B · Reading 2 · Tenses, Passive Voice, Conditionals & Relative Pronouns'],
+    BL2: ['b/listening/unit-02-yes-no-wh-questions.html', 'TOEIC B · Listening 2 · Part 2: Yes/No & Wh-questions'],
+    BR3: ['b/reading/unit-03-prepositions-conjunctions.html', 'TOEIC B · Reading 3 · Prepositions & Conjunctions'],
+    BL3: ['b/listening/unit-03-part-3-business-personnel-travel.html', 'TOEIC B · Listening 3 · Part 3: Business, Personnel, Office Equipment & Travel'],
+    BR4: ['b/reading/unit-04-single-passages.html', 'TOEIC B · Reading 4 · Part 7: Single Passages'],
+    BL4: ['b/listening/unit-04-part-4-meetings-broadcasts-announcements.html', 'TOEIC B · Listening 4 · Part 4: Meetings, Broadcasts & Announcements'],
+    BR5: ['b/reading/unit-05-double-triple-passages.html', 'TOEIC B · Reading 5 · Part 7: Double & Triple Passages'],
+    BL5: ['b/listening/unit-05-part-3-4-recruitment-contracts-promotions.html', 'TOEIC B · Listening 5 · Part 3, 4: Recruitment, Contracts, Promotions & Accounting'],
+    BEM1: ['b/review/exam-master-1.html', 'TOEIC B · Exam Master 1 · Luyện đề & Error Log'],
+    BEM2: ['b/review/exam-master-2.html', 'TOEIC B · Exam Master 2 · Luyện đề & Error Log'],
+    BR6: ['b/reading/unit-06-practice-part-5-6.html', 'TOEIC B · Reading 6 · Reading Practice Part 5, 6'],
+    BL6: ['b/listening/unit-06-practice-part-1-2.html', 'TOEIC B · Listening 6 · Listening Practice Part 1, 2'],
+    BR7: ['b/reading/unit-07-practice-part-7-1.html', 'TOEIC B · Reading 7 · Reading Practice Part 7 (1)'],
+    BL7: ['b/listening/unit-07-practice-part-3.html', 'TOEIC B · Listening 7 · Listening Practice Part 3'],
+    BR8: ['b/reading/unit-08-practice-part-7-2.html', 'TOEIC B · Reading 8 · Reading Practice Part 7 (2)'],
+    BL8: ['b/listening/unit-08-practice-part-4.html', 'TOEIC B · Listening 8 · Listening Practice Part 4'],
+    BR9: ['b/reading/unit-09-practice-part-7-3.html', 'TOEIC B · Reading 9 · Reading Practice Part 7 (3)'],
+    BL9: ['b/listening/unit-09-practice-part-3-4.html', 'TOEIC B · Listening 9 · Listening Practice Part 3, 4'],
+    BEM3: ['b/review/exam-master-3.html', 'TOEIC B · Exam Master 3 · Luyện đề & Error Log'],
+    BEM4: ['b/review/exam-master-4.html', 'TOEIC B · Exam Master 4 · Luyện đề & Error Log']
+  };
+  Object.keys(B).forEach(function (id) { SN_FILES[B[id][0]] = id; SN_TITLES[id] = B[id][1]; });
+})();
 /* lịch của từng khoá; lớp không ghi khoa thì là Pre */
 var SN_COURSES = {
   Pre: { ten: 'TOEIC Pre', sessions: SN_SESSIONS, other: SN_OTHER, total: SN_TOTAL },
-  A: { ten: 'TOEIC A', sessions: SN_SESSIONS_A, other: SN_OTHER_A, total: 24 }
+  A: { ten: 'TOEIC A', sessions: SN_SESSIONS_A, other: SN_OTHER_A, total: 24 },
+  B: { ten: 'TOEIC B', sessions: SN_SESSIONS_B, other: SN_OTHER_B, total: 24 }
 };
 function snKhoa(c) { return c && SN_COURSES[c.khoa] ? c.khoa : 'Pre'; }
-function snIdKhoa(id) { return SN_SESSIONS_A.hasOwnProperty(id) ? 'A' : 'Pre'; }
+function snIdKhoa(id) { return SN_SESSIONS_A.hasOwnProperty(id) ? 'A' : SN_SESSIONS_B.hasOwnProperty(id) ? 'B' : 'Pre'; }
 
 /* ===================== phần xử lý (không cần sửa) ===================== */
 /* giờ mở bài của lớp: gioMo, hoặc giờ tan học trong tên lớp, mặc định 21:15 */

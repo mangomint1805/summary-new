@@ -74,9 +74,10 @@ html[data-theme=dark] .ct-dots button.mid,html[data-theme=dark] .w-miss{backgrou
   var mine=SETS.filter(function(s){ return gv||(c&&snIdKhoa(s.id)===SN.khoa(c)); });
   var set=null, list=[], cur=0, slow=false, stopAt=0, timer=null;
   function key(i){ return 'sn|'+set.id+'|'+i; }
+  if(!mine.length&&c){ main.innerHTML='<div class="ct-empty">Khoá của bạn chưa có bài chép chính tả. <a href="index.html">Về trang chủ</a> xem các bài khác nhé.</div>'; return; }
   if(!mine.length){ main.innerHTML='<div class="ct-empty">🔑 Bạn chưa chọn lớp. <a href="index.html">Về trang chủ chọn lớp</a> để mở bài chép chính tả nhé.</div>'; return; }
   box.innerHTML=mine.map(function(s,i){ var ok=avail(s), n=s.items.length, done=s.items.filter(function(x,j){ return PROG['sn|'+s.id+'|'+j]>=90; }).length;
-    return '<button type="button" class="ct-set" data-i="'+i+'"'+(ok?'':' disabled')+'><b>'+(gv?(s.khoa==='A'?'TOEIC A · ':'TOEIC Pre · '):'')+esc(s.title)+'</b><small>'+esc(s.sub)+' · '+(ok?nq(s)+' câu ('+n+' dòng)'+(done?' · xong '+done+' dòng':''):'🔒 '+esc(why(s)))+'</small></button>'; }).join('');
+    return '<button type="button" class="ct-set" data-i="'+i+'"'+(ok?'':' disabled')+'><b>'+(gv?('TOEIC '+s.khoa+' · '):'')+esc(s.title)+'</b><small>'+esc(s.sub)+' · '+(ok?nq(s)+' câu ('+n+' dòng)'+(done?' · xong '+done+' dòng':''):'🔒 '+esc(why(s)))+'</small></button>'; }).join('');
   box.onclick=function(e){ var b=e.target.closest('.ct-set'); if(!b||b.disabled) return; pick(+b.dataset.i); };
   function pick(i){
     set=mine[i]; lset('sn.dict.set',set.id);
@@ -162,6 +163,6 @@ html[data-theme=dark] .ct-dots button.mid,html[data-theme=dark] .w-miss{backgrou
   else main.innerHTML='<div class="ct-empty">🔒 Chưa có bài nào mở. Phần chép chính tả của mỗi Mock Test mở cùng lúc với trang chữa bài của bài đó.</div>';
 })();
 </script>
-<script>try{var _c=SN.current();if(_c&&SN.khoa(_c)==='A')window.MNAV_LABEL='TOEIC A';}catch(e){}</script>
+<script>try{var _c=SN.current();if(_c&&SN.khoa(_c)!=='Pre')window.MNAV_LABEL='TOEIC '+SN.khoa(_c);}catch(e){}</script>
 <script>window.ETSCFG=window.ETSCFG||{SCRIPT_URL:'https://script.google.com/macros/s/AKfycby3_45o2Zn3FMEMrVAg9nBCiQEIUvU9HgQxI2ZZtwJ4oUQ_bqXxj1vN0kL6cvhbDQCx/exec'};</script><script src="assets/ui.js?v=19" data-site="summary"></script>
 </body></html>
