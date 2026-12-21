@@ -4,6 +4,7 @@ window.MT_UPDATES = [
     id: '2026-12-22', date: '22/12/2026',
     title: 'Sửa lỗi trong bài, dễ dùng hơn trên điện thoại',
     items: [
+      'Listening 5, Listening 6 và Weekly Revision 3: phần "Chữa bài tập trong sách" giờ có đủ mọi câu, kèm câu dịch và mẹo chọn đáp án.',
       'Exam Master 3 lớp A: Part 6 (câu 131–146) giờ hiện đủ 4 đáp án cho từng câu. Trước đó có câu bị trống, có câu lẫn đáp án của câu bên cạnh. Bạn nào đã làm phần này thì mở làm lại nha.',
       'Trên điện thoại, nút "↑ Lên đầu" không còn che mất thanh menu ở cuối màn hình.',
       'Listening 5, Listening 7 và Weekly Revision 3: sửa vài câu ví dụ, câu dịch và phiên âm cho đúng.',
