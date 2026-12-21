@@ -1,6 +1,13 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-22b', date: '22/12/2026',
+    title: 'Ô tìm kiếm ghi đúng tên bài',
+    items: [
+      'Lớp A: khi tìm từ khoá ở trang chủ, kết quả nằm trong Exam Master, Thực chiến đề thi và Mock Test giờ ghi đúng tên bài. Trước đó bị ghi nhầm thành Weekly Revision.'
+    ]
+  },
+  {
     id: '2026-12-22', date: '22/12/2026',
     title: 'Sửa lỗi trong bài, dễ dùng hơn trên điện thoại',
     items: [

@@ -167,6 +167,7 @@
       '<input id="snQ" type="search" autocomplete="off" placeholder="Ví dụ: bị động, câu hỏi đuôi, passive, hợp đồng…">' +
       '<p class="sn-note" id="snNote" aria-live="polite"></p><ul class="sn-res" id="snRes"></ul>';
     firstSec.parentNode.insertBefore(box, firstSec);
+    if (document.body.classList.contains('gvmode')) box.querySelector('#snQ').placeholder = 'Tìm trong bài của mọi khoá';
     var input = box.querySelector('#snQ'), list = box.querySelector('#snRes'), note = box.querySelector('#snNote');
     var index = null, loading = null;
 
@@ -179,7 +180,7 @@
         var id = s.dataset.id, k0 = id.replace(/^A(?=[RL]\d)/, '')[0];
         var kind = (k0 !== id[0] ? 'TOEIC A · ' : '') + (k0 === 'R' ? 'Reading ' : k0 === 'L' ? 'Listening ' : k0 === 'M' ? 'Mock Test ' : k0 === 'P' ? '' : 'Weekly Revision ');
         var label = kind + dn + ' · ' + name.replace('✓ Đã ôn', '').replace(/^Mới/, '').replace(un ? un.textContent : '\u0000', '').replace(/^\s*Unit \d+\s*/, '').replace(/^\s*(Reading|Listening) · /, '').trim();
-        if (k0 === 'P') label = label.replace(/^\d* · /, '');
+        if (k0 === 'P') label = label.replace(/^\d* · /, ''); if (/^[AB][A-Z]/.test(id) && s.dataset.gv) label = 'TOEIC ' + id[0] + ' · ' + s.dataset.gv;
         return fetch(href).then(function (r) { return r.text(); }).then(function (html) {
           var d = new DOMParser().parseFromString(html, 'text/html'), doc = d.querySelector('.doc');
           if (!doc) return [];

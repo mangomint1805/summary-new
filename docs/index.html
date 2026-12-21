@@ -85,35 +85,66 @@ body.k-B .hero::before{content:"Minto English · TOEIC B";}
 .stop.ms .ms-note{margin:2px 0 0;font-size:13.5px;color:var(--dim);}
 .stop.ms.done .dot{border-style:solid;border-color:var(--teal);color:var(--teal);}
 @media (max-width:640px){.stop.ms .dot{width:36px;height:36px;margin-left:6px;}}
-/* Chế độ giáo viên gọn: mỗi lớp 1 thẻ, 2 cột trên máy tính */
-.gv{padding:16px 18px;}
-.gv h2{font-size:20px;}
-.gv>p{font-size:13.5px;margin:2px 0 8px;}
-.gvtop{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0;}
-.gv a.gvs{font-size:13.5px;font-weight:600;color:var(--amber-ink);background:var(--amber-soft);border-radius:99px;padding:6px 12px;text-decoration:none;}
+/* Chế độ giáo viên: chọn khoá ở thanh trên, mỗi lớp và mỗi bài một dòng */
+.gvtabs,.gvx{display:none;}
+body.gvmode .hero{padding:22px 0 10px;}
+body.gvmode .hero h1{font-size:26px;margin:0;}
+body.gvmode .hero::before,body.gvmode .hero p,body.gvmode .hero~.sn-mine,body.gvmode .tips,body.gvmode .sched,body.gvmode .sec[data-khoa],body.gvmode .sec-note,body.gvmode .hero .mbuddy{display:none!important;}
+body.gvmode:not(.k-chung) .more-sites,body.gvmode:not(.k-chung) .lt-quick,body.gvmode:not(.k-chung) [data-chung],body.k-chung .gv,body.k-chung .sn-search,body.k-chung [data-khoa]{display:none!important;}
+body.gvmode .gvtabs{position:sticky;top:var(--mnavh,58px);z-index:30;display:flex;gap:4px;margin:0 0 14px;padding:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.06);}
+.gvtabs button{flex:1;min-width:0;min-height:44px;padding:0 4px;font:inherit;font-size:15px;font-weight:700;white-space:nowrap;border:0;border-radius:9px;background:transparent;color:var(--dim);cursor:pointer;}
+.gvtabs button[aria-pressed=true]{background:var(--amber);color:#fff;}
+html[data-theme=dark] .gvtabs button[aria-pressed=true]{color:#141d42;}
+.gvtabs button:focus-visible{outline:3px solid var(--amber);outline-offset:2px;}
+@media (max-width:359px){.gvtabs button span{display:none;}}
+body.gvmode .gv{margin:0;padding:12px 14px;border:1px solid var(--line);}
+.gvtop{display:flex;align-items:center;justify-content:space-between;gap:8px;}
+.gv .gvtop h2{font-size:17px;margin:0;}
+.gv a.gvs{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--amber-ink);text-decoration:none;}
 .gv a.gvs:hover{text-decoration:underline;}
-#gvClasses{display:grid;gap:10px;margin-top:12px;}
-@media (min-width:760px){#gvClasses{grid-template-columns:1fr 1fr;}}
-.gvc{position:relative;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--paper);min-width:0;}
-.gvc.open{grid-column:1/-1;}
-.gvc-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
-.gvc-h b{font-size:16.5px;color:var(--amber-ink);}
-.gvc-k{font-size:12px;font-weight:700;color:var(--amber-ink);background:var(--amber-soft);border-radius:99px;padding:1px 9px;}
-.gvc-t{font-size:13.5px;color:var(--dim);margin:2px 0 8px;}
-.gvc-p{height:6px;border-radius:3px;background:var(--line);overflow:hidden;}
-.gvc-p i{display:block;height:100%;background:var(--amber);border-radius:3px;}
-.gvc-n{font-size:13px;color:var(--dim);margin-top:4px;}
-.gvc-n b{color:var(--ink);}
-.gvc-next{font-size:14px;line-height:1.45;margin-top:6px;}
-.gvc-a{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
-.gv .gvc-a button,.gv .gvc-a a.b{font-size:13.5px;padding:7px 11px;min-height:36px;}
-@media (max-width:600px){.gvc{padding:12px;}.gvc-a{gap:5px;}.gv .gvc-a button,.gv .gvc-a a.b{padding:7px 9px;}}
+.gvc{border-top:1px solid var(--line);padding:10px 0;min-width:0;}
+.gvc-r{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;}
+.gvc-i{flex:1 1 230px;min-width:0;font-size:14px;line-height:1.5;}
+.gvc-i b{font-size:15.5px;color:var(--amber-ink);}
+.gvc-i small{font-size:13px;color:var(--dim);margin-left:6px;}
+.gvc-i a{color:var(--amber-ink);font-weight:600;}
+.gvc-a{display:flex;flex-wrap:wrap;gap:8px;}
+.gv .gvc-a button,.gv .gvc-a a.b{display:inline-flex;align-items:center;font-size:14px;padding:0 12px;min-height:44px;}
+.gv .gvc-a .mo{border-color:var(--line);}
+.gvc-m{margin-top:10px;}
+.gvc-m p{margin:0 0 8px;font-size:13.5px;}
 .gvc input.link{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
 .gvc .cal{margin-top:10px;overflow-x:auto;}
 .gvc .cal table{margin-top:0;font-size:13.5px;}
 @media (max-width:600px){.gvc .cal th:nth-child(4),.gvc .cal td:nth-child(4){display:none;}.gvc .cal th,.gvc .cal td{padding:5px 6px;}}
-.gv .gvx{margin-top:12px;justify-content:flex-end;}
-.gv .gvx button{border-color:var(--line);color:var(--dim);font-size:13px;padding:6px 12px;}
+.gv p.gv0{margin:0;padding:10px 0 4px;border-top:1px solid var(--line);}
+.gvold{border-top:1px solid var(--line);}
+.gvold summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size:14px;font-weight:600;color:var(--dim);}
+.gvold summary::before{content:"▸";margin-right:8px;}.gvold[open] summary::before{content:"▾";}
+body.gvmode .sn-search{margin:12px 0 0;}
+body.gvmode .sn-search label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+body.gvmode .sn-search input{font-size:16px;padding:10px 14px;}
+body.gvmode .sec{margin:18px 0 6px;font-size:18px;}
+/* danh sách bài: mỗi bài một dòng, bấm cả dòng */
+body.gvmode .path{margin:12px 0 0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+body.gvmode .path::before{display:none;}
+body.gvmode .stop{grid-template-columns:34px 1fr;gap:10px;align-items:center;min-height:46px;padding:6px 12px;border-bottom:1px solid var(--line);break-inside:avoid;}
+body.gvmode .stop:last-child{border-bottom:0;}
+body.gvmode .stop:not(.ms):hover{background:var(--amber-soft);}
+body.gvmode:not(#x) .stop .dot,body.gvmode:not(#x) .stop:hover .dot{width:34px;height:auto;margin:0;padding:0;border:0!important;background:none!important;box-shadow:none!important;transform:none;color:var(--amber-ink)!important;text-align:center;}
+body.gvmode .stop .dot small,body.gvmode .stop.same .dot{display:none;}
+body.gvmode .stop .dot b{font-size:16px;color:inherit;}
+body.gvmode:not(#x) .stop.ms .dot,body.gvmode:not(#x) .stop.ms .name{color:var(--dim)!important;}
+body.gvmode .stop .body{grid-column:2;padding:0;min-width:0;}
+body.gvmode .stop .name{margin:0;font-size:15px;line-height:1.35;}
+body.gvmode .stop .ms-note{display:none;}
+body.gvmode:not(#x) .stop .go{position:absolute;inset:0;margin:0;padding:0;border:0!important;border-radius:0;background:none!important;box-shadow:none!important;transform:none!important;overflow:hidden;font-size:0;}
+body.gvmode .stop .go>*{opacity:0;}
+body.gvmode .stop,body.gvmode .path{animation:none!important;opacity:1!important;transform:none!important;}
+body.gvmode .stop .go:focus-visible{outline-offset:-3px;}
+@media (min-width:760px){body.gvmode .path{columns:2;column-gap:0;column-rule:1px solid var(--line);}body.gvmode .path:has(>:only-child){columns:1;}}
+body.gvmode .gvx{display:block;margin:22px 0 0;text-align:center;}
+.gvx button{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--dim);cursor:pointer;}
 .rieng{display:flex;align-items:center;gap:12px;margin:10px 0;padding:12px 14px;border-radius:14px;border:2px solid var(--brand,#9a5f14);background:var(--brand-soft,#fbecd3);color:inherit;text-decoration:none}.rieng[hidden]{display:none}.rieng small{display:block;color:var(--dim,#5b6270)}.rieng>span:first-child{font-size:1.5rem}.rieng>span:last-child{margin-left:auto;font-weight:700}
 </style>
 <link rel="icon" type="image/png" href="icons/fav-64.png?v=3">
@@ -133,8 +164,17 @@ body.k-B .hero::before{content:"Minto English · TOEIC B";}
     <h1 id="heroT">Tóm tắt kiến thức TOEIC Pre</h1>
     <p id="heroP">Tóm tắt từng bài Reading, Listening và Weekly Revision (giáo trình mới) bằng tiếng Việt, kèm bảng từ vựng và flashcard. Chọn lớp của bạn để xem các bài lớp đã học; bài mới sẽ tự mở vào ngày lớp học tới bài đó.</p>
   </header>
-
-
+  <nav class="gvtabs" id="gvTabs" aria-label="Chọn khoá">
+    <button type="button" data-k="Pre"><span>TOEIC </span>Pre</button><button type="button" data-k="A"><span>TOEIC </span>A</button><button type="button" data-k="B"><span>TOEIC </span>B</button><button type="button" data-k="chung">Khác</button>
+  </nav>
+  <section class="gv" id="gv" aria-label="Lớp đang dạy">
+    <div class="gvtop"><h2>Lớp đang dạy</h2>
+    <a class="gvs" data-khoa="Pre" href="schedule.png" target="_blank">📅 Lịch 24 buổi</a>
+    <a class="gvs" data-khoa="A" href="schedule-a.png" target="_blank">📅 Lịch 24 buổi</a>
+    <a class="gvs" data-khoa="B" href="schedule-b.png" target="_blank">📅 Lịch 24 buổi</a></div>
+    <div id="gvClasses"></div>
+    <details class="gvold" id="gvOld" hidden><summary></summary><div></div></details>
+  </section>
 
   <a class="rieng" id="rieng" href="/hoang/" hidden><span>🎯</span><span><b>Lộ trình ôn thi TOEIC riêng của em</b><small id="riengSub">Thi ngày 28/12 · bấm để học bài hôm nay</small></span><span>→</span></a>
   <div class="lopbar" id="lopbar"><div><b id="lopName"></b><small id="lopInfo"></small></div><button type="button" id="doiLop">Đổi lớp</button><div class="prog"><i id="lopProg"></i></div></div>
@@ -142,16 +182,6 @@ body.k-B .hero::before{content:"Minto English · TOEIC B";}
   <nav class="more-sites" aria-label="Luyện đề thêm">
     <a href="https://mangomint1805.github.io/toeic/"><span class="ic" aria-hidden="true">🎯</span><span><b>Luyện đề TOEIC ETS 2026</b><small>10 đề thi thử 200 câu, chấm điểm ngay, đề mini 10 phút mỗi ngày</small></span><span class="ar" aria-hidden="true">→</span></a>
   </nav>
-
-  <section class="gv" id="gv" aria-label="Chế độ giáo viên">
-    <h2>Chế độ giáo viên</h2>
-    <p>Bài tự mở theo lịch của từng lớp (sửa lớp, ngày khai giảng, ngày nghỉ trong <b>docs/classes.js</b>). Máy này xem được mọi bài.</p>
-    <div class="gvtop"><a class="gvs" href="schedule.png" target="_blank">📅 Lịch TOEIC Pre</a>
-    <a class="gvs" href="schedule-a.png" target="_blank">📅 Lịch TOEIC A</a>
-    <a class="gvs" href="schedule-b.png" target="_blank">📅 Lịch TOEIC B</a></div>
-    <div id="gvClasses"></div>
-    <div class="row gvx"><button type="button" id="gvExit">Thoát chế độ giáo viên trên máy này</button></div>
-  </section>
 
   <h2 class="sec" data-khoa="Pre">Lộ trình theo buổi học</h2>
   <p class="sec-note" data-khoa="Pre">Các bài xếp đúng thứ tự 24 buổi học trên lớp. Bài tóm tắt tự mở sau giờ tan học của buổi học bài đó; các buổi luyện đề, kiểm tra ghi ngày học để bạn theo dõi.</p>
@@ -271,15 +301,15 @@ body.k-B .hero::before{content:"Minto English · TOEIC B";}
     <li class="stop ms" data-s="24"><div class="dot" role="img" aria-label="Buổi 24"><small>Buổi</small><b>24</b></div><div class="body"><p class="name">Progress Test 2</p><p class="ms-note">Kiểm tra cuối khoá<span class="ms-when"></span></p></div></li>
   </ol>
 
-  <h2 class="sec">Luyện nghe</h2>
-  <p class="sec-note">Chép chính tả từng câu trong audio Mock Test Part 1, 2. Bài của Mock Test nào mở cùng lúc với trang chữa bài Mock Test đó.</p>
-  <ol class="path">
+  <h2 class="sec" data-chung>Luyện nghe</h2>
+  <p class="sec-note" data-chung>Chép chính tả từng câu trong audio Mock Test Part 1, 2. Bài của Mock Test nào mở cùng lúc với trang chữa bài Mock Test đó.</p>
+  <ol class="path" data-chung>
     <li class="stop open"><div class="dot" role="img" aria-label="Chép chính tả"><small>Nghe</small><b>✎</b></div><div class="body"><p class="name">Chép chính tả Listening</p><a class="go" href="chinh-ta.html"><span>Luyện ngay</span><i>Nghe từng câu, gõ lại, web chỉ ra từ sai và từ còn thiếu · có nút nghe chậm</i></a></div></li>
   </ol>
 
-  <h2 class="sec">Chuyên đề</h2>
-  <p class="sec-note">Các chuyên đề gom kiến thức theo chủ điểm cho các bạn dễ ôn bài. Luôn mở, trong mỗi bài có ghi bài học tương ứng trong chương trình.</p>
-  <ol class="path">
+  <h2 class="sec" data-chung>Chuyên đề</h2>
+  <p class="sec-note" data-chung>Các chuyên đề gom kiến thức theo chủ điểm cho các bạn dễ ôn bài. Luôn mở, trong mỗi bài có ghi bài học tương ứng trong chương trình.</p>
+  <ol class="path" data-chung>
     <li class="stop open"><div class="dot" role="img" aria-label="Chuyên đề 1"><small>Chủ đề</small><b>1</b></div><div class="body"><p class="name">Phân biệt loại từ: Tính – Danh – Động – Trạng</p><a class="go" href="chuyen-de/phan-biet-loai-tu.html"><span>Xem bài</span><i>Luôn mở · Adjective, Noun, Verb, Adverb + 12 câu luyện Part 5</i></a></div></li>
     <li class="stop open"><div class="dot" role="img" aria-label="Chuyên đề 2"><small>Chủ đề</small><b>2</b></div><div class="body"><p class="name">Đại từ trong TOEIC</p><a class="go" href="chuyen-de/dai-tu.html"><span>Xem bài</span><i>Luôn mở · Nhân xưng, sở hữu, phản thân, each other, those who… · 12 câu Part 5</i></a></div></li>
     <li class="stop open"><div class="dot" role="img" aria-label="Chuyên đề 3"><small>Chủ đề</small><b>3</b></div><div class="body"><p class="name">Các thì của động từ trong TOEIC</p><a class="go" href="chuyen-de/thi-dong-tu.html"><span>Xem bài</span><i>Luôn mở · Hiện tại, quá khứ, hoàn thành, tương lai + dấu hiệu nhận biết · 12 câu Part 5</i></a></div></li>
@@ -304,6 +334,8 @@ body.k-B .hero::before{content:"Minto English · TOEIC B";}
       <li>Xem được trên cả máy tính và điện thoại.</li>
     </ul>
   </section>
+
+  <div class="gvx"><button type="button" id="gvExit">Thoát chế độ giáo viên trên máy này</button></div>
 
   <footer id="footT">TOEIC Pre</footer>
 </div>
@@ -374,38 +406,55 @@ body.k-B .hero::before{content:"Minto English · TOEIC B";}
   document.body.classList.add('gvmode'); document.body.classList.remove('gated');
   paint(null,true);
   var NAME={}; stops.forEach(function(s){ var id=s.dataset.id; var dn=(s.querySelector('.dot b')||{}).textContent; NAME[id]=s.dataset.gv||(id[0]==='P'?s.querySelector('.name').textContent:id[0]==='W'?'Weekly Revision '+dn:(id[0]==='R'?'Reading ':'Listening ')+dn+' · '+s.querySelector('.name').textContent); });
-  var base=location.origin+location.pathname, box=document.getElementById('gvClasses'), t=SN.today();
+  var base=location.origin+location.pathname, box=document.getElementById('gvClasses'), old=document.getElementById('gvOld');
+  document.title='Trang giáo viên'; document.getElementById('heroT').textContent='Trang giáo viên'; document.getElementById('footT').textContent='Minto English'; window.MNAV_LABEL='Giáo viên';
+  var HREF={}; stops.forEach(function(s){ var a=s.querySelector('a.go'); if(!a) return; HREF[s.dataset.id]=a.getAttribute('href'); a.setAttribute('aria-label',NAME[s.dataset.id]); });
   SN_CLASSES.forEach(function(c){
     var CO=SN.course(c), OTHER=CO.other, BY={};
     Object.keys(CO.sessions).forEach(function(id){var k=CO.sessions[id]; if(NAME[id]) (BY[k]=BY[k]||[]).push(id);});
     var ds=SN.dates(c), n=SN.doneSessions(c), nextShown=false, rows='';
+    function noidung(s){ var o=OTHER[s], trung=o&&(BY[s]||[]).some(function(id){return NAME[id].toLowerCase().indexOf(o.toLowerCase())>=0;}); return (o&&!trung?[o]:[]).concat((BY[s]||[]).map(function(id){return HREF[id]?'<a href="'+HREF[id]+'">'+NAME[id]+'</a>':NAME[id];})).join(' + '); }
     ds.forEach(function(d,k){
       var s=k+1, id=BY[s], cls=s<=n?'done':(!nextShown?(nextShown=true,'next'):'');
-      rows+='<tr class="'+cls+'"><td>'+s+'</td><td>'+SN.fmt(d,true)+'</td><td>'+(OTHER[s]?[OTHER[s]]:[]).concat((id||[]).map(function(x){return NAME[x];})).join(' + ')+'</td><td>'+(id?(s<=n?'<span class="tag o">Đã mở</span>':'<span class="tag l">Chưa mở</span>'):'')+'</td></tr>';
+      rows+='<tr class="'+cls+'"><td>'+s+'</td><td>'+SN.fmt(d,true)+'</td><td>'+noidung(s)+'</td><td>'+(id?(s<=n?'<span class="tag o">Đã mở</span>':'<span class="tag l">Chưa mở</span>'):'')+'</td></tr>';
     });
     var link=base+'?lop='+encodeURIComponent(c.ma);
     var m=/^(\S+)\s*\((.*)\)\s*$/.exec(c.ten||''), code=m?m[1]:(c.ten||c.ma), when=m?m[2]:'';
-    var tot=ds.length, done=Math.min(n,tot), ns=done+1, nx='';
-    if(ns<=tot){ var cont=(OTHER[ns]?[OTHER[ns]]:[]).concat((BY[ns]||[]).map(function(x){return NAME[x];})).join(' + '); nx='<div class="gvc-next">Buổi tới: <b>Buổi '+ns+' · '+SN.fmt(ds[ns-1],true)+'</b>'+(cont?' · '+cont:'')+'</div>'; }
-    else nx='<div class="gvc-next">Đã học xong '+tot+' buổi 🎉</div>';
-    var kh=(typeof CO!=='undefined'&&CO&&CO.ten)?'<span class="gvc-k">'+CO.ten+'</span>':'';
-    var div=document.createElement('div'); div.className='gvc';
-    div.innerHTML='<div class="gvc-h"><b>'+code+'</b>'+kh+'</div>'+
-      '<div class="gvc-t">'+(when?when+' · ':'')+SN.fmt(ds[0],true)+' → '+SN.fmt(ds[tot-1],true)+'/'+ds[tot-1].getFullYear()+'</div>'+
-      '<div class="gvc-p" role="img" aria-label="Đã học '+done+'/'+tot+' buổi"><i style="width:'+Math.round(done/tot*100)+'%"></i></div>'+
-      '<div class="gvc-n">Đã học <b>'+done+'/'+tot+'</b> buổi'+(c.hocToi?' · đang ép mở tới buổi '+c.hocToi:'')+'</div>'+nx+
-      '<div class="gvc-a"><button type="button" class="main cp" title="'+link+'">📋 Chép link</button><a class="b" target="_blank" href="'+base+'?xem='+encodeURIComponent(c.ma)+'">👀 Xem như HS</a><button type="button" class="b calt" aria-expanded="false" title="Lịch '+tot+' buổi của lớp">📅 Lịch</button></div>'+
-      '<input class="link" readonly tabindex="-1" aria-hidden="true" value="'+link+'">'+
-      '<div class="cal" hidden><table><thead><tr><th>Buổi</th><th>Ngày</th><th>Nội dung</th><th></th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+    var tot=ds.length, done=Math.min(n,tot), ns=done+1, xong=done>=tot;
+    var div=document.createElement('div'); div.className='gvc'; div.dataset.khoa=SN.khoa(c);
+    div.innerHTML='<div class="gvc-r"><div class="gvc-i"><b>'+code+'</b><small>đã học '+done+'/'+tot+' buổi'+(c.hocToi?' · đang ép mở tới buổi '+c.hocToi:'')+'</small>'+
+      (xong?'':'<br>Buổi '+ns+' · '+SN.fmt(ds[ns-1],true)+(noidung(ns)?' · '+noidung(ns):''))+'</div>'+
+      '<div class="gvc-a"><button type="button" class="cp" title="'+link+'">📋 Chép link</button><button type="button" class="mo" aria-expanded="false">Thêm ▾</button></div></div>'+
+      '<div class="gvc-m" hidden><p>'+(when?when+' · ':'')+SN.fmt(ds[0],true)+' → '+SN.fmt(ds[tot-1],true)+'/'+ds[tot-1].getFullYear()+'</p>'+
+      '<div class="gvc-a"><a class="b" target="_blank" href="'+base+'?xem='+encodeURIComponent(c.ma)+'">👀 Xem như học viên</a></div>'+
+      '<div class="cal"><table><thead><tr><th>Buổi</th><th>Ngày</th><th>Nội dung</th><th></th></tr></thead><tbody>'+rows+'</tbody></table></div></div>'+
+      '<input class="link" readonly tabindex="-1" aria-hidden="true" value="'+link+'">';
     div.querySelector('.cp').onclick=function(){
       var inp=div.querySelector('input'), bt=this;
       function ok(){ bt.textContent='✓ Đã chép'; setTimeout(function(){ bt.textContent='📋 Chép link'; },2000); }
       if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(link).then(ok,function(){inp.select();document.execCommand('copy');ok();});
       else{inp.select();document.execCommand('copy');ok();}
     };
-    div.querySelector('.calt').onclick=function(){ var cal=div.querySelector('.cal'), op=cal.hidden; cal.hidden=!op; this.setAttribute('aria-expanded',op?'true':'false'); div.classList.toggle('open',op); };
-    box.appendChild(div);
+    div.querySelector('.mo').onclick=function(){ var x=div.querySelector('.gvc-m'), op=x.hidden; x.hidden=!op; this.setAttribute('aria-expanded',op?'true':'false'); this.textContent=op?'Thu gọn ▴':'Thêm ▾'; };
+    (xong?old.lastElementChild:box).appendChild(div);
   });
+  Object.keys(SN_COURSES).forEach(function(k){
+    if(box.querySelector('.gvc[data-khoa="'+k+'"]')) return;
+    var p=document.createElement('p'); p.className='gv0'; p.dataset.khoa=k; p.textContent='Chưa có lớp '+SN_COURSES[k].ten+' nào đang học trên web.'; box.appendChild(p);
+  });
+  // thanh chọn khoá, nhớ khoá xem lần trước
+  var KS=['Pre','A','B','chung'], tabs=[].slice.call(document.querySelectorAll('#gvTabs button')), first=box.querySelector('.gvc'), cur=null;
+  function tab(k){
+    KS.forEach(function(x){ document.body.classList.toggle('k-'+x,x===k); });
+    tabs.forEach(function(b){ b.setAttribute('aria-pressed',b.dataset.k===k?'true':'false'); });
+    var no=old.querySelectorAll('.gvc[data-khoa="'+k+'"]').length; old.hidden=!no; old.firstElementChild.textContent='Lớp đã học xong ('+no+')';
+    try{ localStorage.setItem('sn.gv.khoa',k); }catch(e){}
+  }
+  try{ cur=localStorage.getItem('sn.gv.khoa'); }catch(e){}
+  tab(KS.indexOf(cur)>=0?cur:first?first.dataset.khoa:'Pre');
+  tabs.forEach(function(b){ b.onclick=function(){ tab(b.dataset.k); window.scrollTo(0,0); }; });
+  function navh(){ var h=document.querySelector('header.mnav'); if(h) document.documentElement.style.setProperty('--mnavh',(h.offsetHeight+6)+'px'); }
+  window.addEventListener('load',navh); window.addEventListener('resize',navh);
   document.getElementById('gvExit').onclick=function(){ SN.teacher(false); location.href=base; };
 })();
 </script>
