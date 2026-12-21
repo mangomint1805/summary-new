@@ -1,6 +1,17 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-22', date: '22/12/2026',
+    title: 'Sửa lỗi trong bài, dễ dùng hơn trên điện thoại',
+    items: [
+      'Exam Master 3 lớp A: Part 6 (câu 131–146) giờ hiện đủ 4 đáp án cho từng câu. Trước đó có câu bị trống, có câu lẫn đáp án của câu bên cạnh. Bạn nào đã làm phần này thì mở làm lại nha.',
+      'Trên điện thoại, nút "↑ Lên đầu" không còn che mất thanh menu ở cuối màn hình.',
+      'Listening 5, Listening 7 và Weekly Revision 3: sửa vài câu ví dụ, câu dịch và phiên âm cho đúng.',
+      'Chuyên đề Giới từ và Sự hòa hợp: các cụm từ trong bảng từ vựng đã có đủ phiên âm.',
+      'Trang chủ: bỏ một ô bị hiện nhầm, nhìn gọn hơn.'
+    ]
+  },
+  {
     id: '2026-12-14b', date: '14/12/2026',
     title: 'Sửa lỗi chính tả trong Exam Master 2',
     items: [

@@ -66,7 +66,7 @@ html[data-theme=dark] .ct-dots button.mid,html[data-theme=dark] .w-miss{backgrou
   var gv=SN.teacher(), c=SN.current();
   function avail(s){ if(gv) return true; if(!c) return false; return snIdKhoa(s.id)===SN.khoa(c) && SN.isOpen(c,s.id); }
   function why(s){
-    if(!c) return 'Nhập mã lớp ở trang chủ';
+    if(!c) return 'Chọn lớp ở trang chủ';
     if(SN.isClosed(c,s.id)) return 'Đã đóng (khoá học kết thúc)';
     var d=SN.openDate(c,s.id); return d?'Mở '+snEndText(c)+' ngày '+SN.fmt(d,true):'Chưa mở';
   }
@@ -74,7 +74,7 @@ html[data-theme=dark] .ct-dots button.mid,html[data-theme=dark] .w-miss{backgrou
   var mine=SETS.filter(function(s){ return gv||(c&&snIdKhoa(s.id)===SN.khoa(c)); });
   var set=null, list=[], cur=0, slow=false, stopAt=0, timer=null;
   function key(i){ return 'sn|'+set.id+'|'+i; }
-  if(!mine.length){ main.innerHTML='<div class="ct-empty">🔑 Bạn chưa nhập mã lớp. <a href="index.html">Về trang chủ nhập mã lớp</a> để mở bài chép chính tả nhé.</div>'; return; }
+  if(!mine.length){ main.innerHTML='<div class="ct-empty">🔑 Bạn chưa chọn lớp. <a href="index.html">Về trang chủ chọn lớp</a> để mở bài chép chính tả nhé.</div>'; return; }
   box.innerHTML=mine.map(function(s,i){ var ok=avail(s), n=s.items.length, done=s.items.filter(function(x,j){ return PROG['sn|'+s.id+'|'+j]>=90; }).length;
     return '<button type="button" class="ct-set" data-i="'+i+'"'+(ok?'':' disabled')+'><b>'+(gv?(s.khoa==='A'?'TOEIC A · ':'TOEIC Pre · '):'')+esc(s.title)+'</b><small>'+esc(s.sub)+' · '+(ok?nq(s)+' câu ('+n+' dòng)'+(done?' · xong '+done+' dòng':''):'🔒 '+esc(why(s)))+'</small></button>'; }).join('');
   box.onclick=function(e){ var b=e.target.closest('.ct-set'); if(!b||b.disabled) return; pick(+b.dataset.i); };

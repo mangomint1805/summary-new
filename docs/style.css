@@ -118,6 +118,8 @@ main > h1{margin-top:10px;}
 .doc tbody tr:last-child>*{border-bottom:0;}
 .doc tbody tr:nth-child(even){background:#fcfaf6;}
 .sn-top{right:auto!important;left:16px;}
+/* điện thoại: nút "Lên đầu" nằm trên thanh menu dưới đáy, không đè lên menu */
+@media (max-width:760px){body.has-nav .sn-top{bottom:calc(80px + env(safe-area-inset-bottom));}}
 /* giao diện tối */
 html[data-theme=dark] .doc thead th,html[data-theme=dark] .doc tr:first-child th{background:#3b2d1b!important;color:#f0c787;}
 html[data-theme=dark] .doc tbody tr:nth-child(even),html[data-theme=dark] .doc table.pron tbody tr:nth-child(even){background:#20242a;}
