@@ -5,7 +5,7 @@ window.MT_UPDATES = [
     title: 'Thêm lớp TOB122914, lớp TOA122624 đổi lịch',
     items: [
       'Lớp TOEIC B mới TOB122914 (2-4-6, 17h45) đã có trên web: nhập mã lớp là thấy lịch và bài, học xong buổi nào thì bài buổi đó mở.',
-      'Lớp nghỉ thứ Sáu 25/12 (Noel) nên bài thi giữa kỳ dời sang thứ Hai 28/12. Các bài sau đó mở lùi lại một buổi.'
+      'Lớp TOA122624 nghỉ thứ Sáu 25/12 (Noel) nên bài thi giữa kỳ dời sang thứ Hai 28/12. Các bài sau đó mở lùi lại một buổi.'
     ]
   },
   {
