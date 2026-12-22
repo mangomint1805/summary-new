@@ -1,6 +1,14 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-23', date: '23/12/2026',
+    title: 'Thêm lớp TOB122914, lớp TOA122624 đổi lịch',
+    items: [
+      'Lớp TOEIC B mới TOB122914 (2-4-6, 17h45) đã có trên web: nhập mã lớp là thấy lịch và bài, học xong buổi nào thì bài buổi đó mở.',
+      'Lớp nghỉ thứ Sáu 25/12 (Noel) nên bài thi giữa kỳ dời sang thứ Hai 28/12. Các bài sau đó mở lùi lại một buổi.'
+    ]
+  },
+  {
     id: '2026-12-22d', date: '22/12/2026',
     title: 'Thêm Luyện Part 5 sau bài Reading 📝',
     items: [
