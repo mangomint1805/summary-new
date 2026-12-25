@@ -1,6 +1,13 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-25', date: '25/12/2026',
+    title: 'Link web hiện đúng tên khi gửi qua Zalo',
+    items: [
+      'Gửi link web cho bạn bè thì khung xem trước ghi "Tóm tắt kiến thức TOEIC", không còn ghi riêng lớp Pre nữa. Vào web thì tên khoá vẫn hiện theo lớp của bạn.'
+    ]
+  },
+  {
     id: '2026-12-23', date: '23/12/2026',
     title: 'Thêm lớp TOB122914, lớp TOA122624 đổi lịch',
     items: [
