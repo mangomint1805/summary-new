@@ -1,6 +1,14 @@
 /* Có gì mới trên web Tóm tắt kiến thức (giáo trình mới) — mới nhất ở trên cùng. Thêm mục mới vào ĐẦU danh sách; id là ngày (YYYY-MM-DD), cùng ngày thì thêm hậu tố (2026-10-22b). link (tuỳ chọn): [đường dẫn, chữ trên nút]. */
 window.MT_UPDATES = [
   {
+    id: '2026-12-30', date: '30/12/2026',
+    title: 'TOEIC B Reading 2: thêm phần học kỹ ngữ pháp 📚',
+    items: [
+      'Bài Reading 2 của TOEIC B có thêm mục "Học kỹ hơn": các thì, câu bị động, đại từ quan hệ, câu điều kiện và đảo ngữ, có công thức, ví dụ dịch nghĩa và bẫy hay gặp.',
+      'Bạn nào quên kiến thức cũ thì bấm mở đúng mục mình cần để ôn lại.'
+    ]
+  },
+  {
     id: '2026-12-25', date: '25/12/2026',
     title: 'Link web hiện đúng tên khi gửi qua Zalo',
     items: [
